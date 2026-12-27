@@ -19,9 +19,16 @@ brew install --cask zhoushoujianwork/committrail/commit-trail
 ```
 
 ### Option 2: Direct Download (Apple Notarized)
-- **Latest v1.2.0 (Build 52)**: [Commit-Trail-macOS.zip](https://committrail.app/releases/Commit-Trail-macOS.zip) (~16.1 MB)
-- **SHA-256**: `2bdd7dd74d7f5369ea36fdaa9113adf40cd33317b47fa07d7e71f229b1178f28` ([SHA256SUMS.txt](https://committrail.app/releases/SHA256SUMS.txt))
+- **Latest v1.3.0 (Build 53)**: [Commit-Trail-macOS.zip](https://committrail.app/releases/Commit-Trail-macOS.zip) (~16.1 MB)
+- **SHA-256**: `69b43071a977c6822741e95292eb145463c24153f9a1854c8b3df7e88c37e898` ([SHA256SUMS.txt](https://committrail.app/releases/SHA256SUMS.txt))
 - **Auto-updates**: Built-in Sparkle (Ed25519 verified)
+
+## What's New in v1.3.0 (Build 53)
+
+- **Live AI Task Badges & Hover Exchange Preview**: Track **Codex, Claude Code, and Antigravity** tasks right in the repository list and terminal tabs. Hover to scroll through the last exchange, or click a task to jump directly to its tab.
+- **Sidebar Open PR / MR Previews & Cleaner Toolbar**: Preview open pull requests and merge requests in the sidebar; the repository toolbar groups duplicate actions while keeping your custom shortcuts.
+- **⌘V Screenshot Paste & Per-Repo Drawer Width**: Paste screenshots directly with `⌘V` in supported built-in AI terminals; the right sidebar remembers its width per working directory.
+- **Adaptive Commit Graph Width**: The graph automatically adapts to visible branches, prioritizing branch lines and commit messages in narrow split windows.
 
 ## Key Features
 

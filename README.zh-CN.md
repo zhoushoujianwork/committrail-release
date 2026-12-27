@@ -18,9 +18,16 @@ brew install --cask zhoushoujianwork/committrail/commit-trail
 ```
 
 ### 方式二：官网直链下载（已通过 Apple 公证）
-- **最新版 v1.2.0 (Build 52)**：[Commit-Trail-macOS.zip](https://committrail.app/releases/Commit-Trail-macOS.zip)（约 16.1 MB）
-- **SHA-256**：`2bdd7dd74d7f5369ea36fdaa9113adf40cd33317b47fa07d7e71f229b1178f28`（[校验文件](https://committrail.app/releases/SHA256SUMS.txt)）
+- **最新版 v1.3.0 (Build 53)**：[Commit-Trail-macOS.zip](https://committrail.app/releases/Commit-Trail-macOS.zip)（约 16.1 MB）
+- **SHA-256**：`69b43071a977c6822741e95292eb145463c24153f9a1854c8b3df7e88c37e898`（[校验文件](https://committrail.app/releases/SHA256SUMS.txt)）
 - **自动更新**：内置 Sparkle（Ed25519 签名验证）
+
+## v1.3.0 (Build 53) 更新亮点
+
+- **三端 AI 任务状态 + 悬停滚动预览上轮问答**：在仓库列表和终端标签实时查看 **Codex、Claude Code、Antigravity** 任务状态；悬停可滚动阅读上一轮问答，点击任务直达对应标签。
+- **侧栏待处理 PR / MR 预览 + 精简工具栏**：侧栏直接预览开放中的 PR / MR；仓库工具栏收拢重复操作，同时保留自定义常用快捷项。
+- **内置 AI 终端 `⌘V` 粘贴截图 + 按目录记忆抽屉宽度**：支持图片的内置 AI 终端可直接 `⌘V` 粘贴截图；切换项目时右侧抽屉自动恢复该目录上次宽度。
+- **提交图自适应可见分支列宽**：窄屏/分屏时优先保住分支连线和提交说明。
 
 ## 核心亮点
 
